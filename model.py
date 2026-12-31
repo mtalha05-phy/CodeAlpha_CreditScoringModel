@@ -79,7 +79,8 @@ def train():
     return {"model": models[best], "name": best, "threshold": threshold,
             "table": pd.DataFrame(rows).round(3),
             "roc": pd.DataFrame({"False positive rate": fpr, "True positive rate": tpr}),
-            "confusion": confusion_matrix(y_test, p >= threshold)}
+            "confusion": confusion_matrix(y_test, p >= threshold),
+            "importance": pd.Series(models["Random forest"][-1].feature_importances_, index=X.columns)}
 
 
 def predict(bundle, applicant):
