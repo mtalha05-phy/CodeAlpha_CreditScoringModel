@@ -116,7 +116,8 @@ with perf_tab:
     left.subheader("ROC curve")
     left.line_chart(b["roc"], x="False positive rate", y="True positive rate")
     right.subheader("What the Random forest relies on")
-    right.bar_chart(b["importance"].rename(index=LABELS), horizontal=True, x_label="Importance")
+    importance = pd.Series(b["model"][-1].feature_importances_, index=b["model"].feature_names_in_)
+    right.bar_chart(importance.rename(index=LABELS), horizontal=True, x_label="Importance")
     st.subheader("Confusion matrix")
     st.dataframe(pd.DataFrame(b["confusion"], index=["Actually repaid", "Actually defaulted"],
                               columns=["Predicted repaid", "Predicted default"]))
