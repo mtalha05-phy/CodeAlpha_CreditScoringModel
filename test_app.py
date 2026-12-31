@@ -21,5 +21,6 @@ def test_model_quality_and_sense():
 
 def test_app_scores_an_applicant():
     app = AppTest.from_file("app.py", default_timeout=120).run()
-    app.button[0].click().run()
-    assert not app.exception and len(app.metric) == 2
+    assert not app.exception
+    app.radio[0].set_value(2).run()
+    assert not app.exception and len(app.metric) == 4
