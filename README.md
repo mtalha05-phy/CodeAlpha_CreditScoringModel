@@ -4,7 +4,8 @@ CodeAlpha Machine Learning Internship, Task 1. By Muhammad Talha.
 
 Predicts whether a loan applicant is likely to default, using income, debts, assets,
 job history and past credit records. Includes a web interface.
-
+## 🚀 Live Demo
+[Launch Disease Prediction App](https://codealpha-credit-scoringmodel.streamlit.app/)
 ## Data
 4,454 applications with a known outcome, from
 https://github.com/gastonstat/CreditScoring (`CreditScoring.csv`).
