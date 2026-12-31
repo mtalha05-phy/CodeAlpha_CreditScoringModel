@@ -30,6 +30,10 @@ The value 99999999 is treated as missing. The source's money units are not named
 
 `python model.py` prints the results. `python -m pytest` runs the tests.
 
+## Currency
+The data names no currency. PKR (1 unit = 1,000) and USD (1 unit = 10) are illustrative
+display scales, not exchange rates.
+
 ## Limitations
 Educational use only. The data is old and from one source, about 4 in 10 applicants
 flagged as high risk do repay, and fairness across groups such as age was not audited.
